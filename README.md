@@ -1,10 +1,10 @@
-Gabriel’s TECH
+AUREVIX Technology
 
 Digital Solutions | Web Development | Software Development
 
 📌 Overview
 
-Gabriel’s TECH is a digital solutions initiative focused on developing practical technology solutions, professional web experiences, and software that addresses real-world business needs.
+AUREVIX Technology is a digital solutions initiative focused on developing practical technology solutions, professional web experiences, and software that addresses real-world business needs.
 
 🎯 Objectives
 
